@@ -1,9 +1,11 @@
 ## Suwan Shen
 
+GIS | GeoAI | Spatial Decision-Support
+
 Associate Professor, Urban & Regional Planning  
 University of Hawaiʻi at Mānoa  
 
-**GeoAI & GIS for spatial decision-support | climate resilience, built environment, accessibility**
+**GeoAI & GIS for spatial decision-support in climate resilience, the built environment, and accessibility**
 
 ---
 
@@ -13,7 +15,7 @@ I use GIS, spatial analysis, and GeoAI to support planning decision-making, with
 - Climate resilience & adaptation  
 - Built environment and infrastructure systems  
 - Accessibility and spatial equity  
-- GeoAI and spatial analysis for planning decision-support  
+- Data-driven methods for planning and spatial decision-making  
 
 ### Methods & Tools
 - GIS (ArcGIS Pro, spatial statistics)  
