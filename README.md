@@ -1,4 +1,3 @@
-GIS | GeoAI | Spatial Decision-Support for Planning
 ## Suwan Shen
 
 Associate Professor, Urban & Regional Planning  
