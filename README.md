@@ -7,7 +7,7 @@ University of Hawaiʻi at Mānoa
 
 ---
 
-I use GIS, spatial analysis, and GeoAI as decision-support tools for urban planning, with a focus on climate resilience, accessibility, and the built environment.
+I use GIS, spatial analysis, and GeoAI to support planning decision-making, with a focus on climate resilience, accessibility, and the built environment.
 
 ### Research Areas
 - Climate resilience & adaptation  
