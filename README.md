@@ -22,7 +22,8 @@ I use GIS, spatial analysis, and GeoAI as decision-support tools for urban plann
 - Spatial data analysis and visualization  
 
 ### Selected Work
-(coming soon)
+- Walkability and activity mismatch analysis using mobility and GIS data (Honolulu case study)
+- Climate resilience and infrastructure vulnerability assessment using spatial analysis
 
 ### Links
 - [Faculty Page](https://durp.manoa.hawaii.edu/faculty/suwan-shen/)  
