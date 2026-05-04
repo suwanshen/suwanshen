@@ -1,4 +1,4 @@
-[## Suwan Shen
+## Suwan Shen
 
 Associate Professor, Urban & Regional Planning  
 University of Hawaiʻi at Mānoa  
